@@ -4,7 +4,7 @@ Hangman Game is a simple text-based word guessing game written in Kotlin. Player
 
 Instructions for Build and Use
 
-Video demonstration: (you can add a link later if you make one)
+Video demonstration:(https://youtu.be/NITT7CewKuo)
 
 Steps to build and/or run the software:
 
